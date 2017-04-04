@@ -7,7 +7,7 @@
 * Y: Pandas Series or DataFrame of values to be predicted
 * params_list (optional): list of dictionaries of fashion {param_name: value}
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Returns*: 
+*Returns*: 
 
-		- DataFrame of: train and test accuracies, for each trial, for each params set
-		- 5 trials in total, with data split into 5 shuffled, stratified folds
+* DataFrame of: train and test accuracies, for each trial, for each params set
+* 5 trials in total, with data split into 5 shuffled, stratified folds
