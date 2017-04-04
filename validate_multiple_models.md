@@ -8,5 +8,4 @@ run *five_fold_model_validation* for multiple models.
 
 *Returns*: 
 
-DataFrame of: train and test accuracies, for each trial, for each params set
-5 trials in total, with data split into 5 shuffled, stratified folds
+* Similar to *five_fold_validation*, except each model gets its own set of columns
