@@ -1,5 +1,7 @@
 **five_fold_validation**: allows for automated model evaluation. 
 
+--
+
 *Input*: 
 
 `model_func` 
@@ -14,6 +16,9 @@
 `params_list (optional)`
 * list of dictionaries of fashion {param_name: value}
 
+![five_fold_input](images/single_args.png)
+
+--
 
 *Returns*: 
 
