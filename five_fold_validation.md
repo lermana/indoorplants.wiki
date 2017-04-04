@@ -1,4 +1,4 @@
-**five_fold_validation**: allows for automated model evaluation. 
+*five_fold_validation*: allows for automated model evaluation. 
 
 --
 
