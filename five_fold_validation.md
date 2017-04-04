@@ -16,6 +16,8 @@
 `params_list (optional)`
 * list of dictionaries of fashion {param_name: value}
 
+Example model and params_list args:
+
 ![five_fold_input](images/single_args.png)
 
 --
