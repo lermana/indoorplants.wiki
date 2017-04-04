@@ -14,6 +14,7 @@
 `params_list (optional)`
 * list of dictionaries of fashion {param_name: value}
 
+
 *Returns*: 
 
 * DataFrame of: train and test accuracies, for each trial, for each params set
