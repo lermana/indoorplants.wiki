@@ -25,5 +25,3 @@ Example `model_funcs` and `params_list` args:
 Example results:
 
 ![five_fold_input](images/multi_results.png)
-
---
