@@ -1,6 +1,6 @@
 #### overview
 
-A module that provides streamlined and tidy model evaluation, for use with models from *sci-kit learn*. [code](https://github.com/lermana/modeling/blob/master/evaluation.py)
+A module that provides streamlined and tidy model evaluation, for use with models from *scikit-learn*. [code](https://github.com/lermana/modeling/blob/master/evaluation.py)
 
 --
 
@@ -22,4 +22,4 @@ Additional functions include decomposed routines used by the aforementioned vali
 
 #### dependencies
     
-This code was written using *Python 3.5*, *Pandas 0.19.2*, *sci-kit learn 0.18.1*, and *NumPy 1.12.0*.	
+This code was written using *Python 3.5*, *Pandas 0.19.2*, *scikit-learn 0.18.1*, and *NumPy 1.12.0*.	
