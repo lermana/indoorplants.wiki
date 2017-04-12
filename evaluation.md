@@ -12,7 +12,7 @@ Some key functions are:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*five_fold_validation*: automated model evaluation. [docs.](https://github.com/lermana/modeling/wiki/five_fold_validation)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*validate_multiple_models*: five_fold_model_validation for multiple models, returning aggregate results. [docs.](https://github.com/lermana/modeling/wiki/validate_multiple_models)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*validate_multiple_models*: *five_fold...* for multiple models, returning aggregate results. [docs.](https://github.com/lermana/modeling/wiki/validate_multiple_models)
 
 --
 
