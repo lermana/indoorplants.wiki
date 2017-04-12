@@ -1,6 +1,6 @@
 ### Overview
 
-The Jupyter notebook in this repo details my attempts to classify a given mushroom, as represented by a number of different features, as either poisonous or edible. 
+The _mushroom_classification_ notebook in this repo details my attempts to classify a given mushroom, as represented by a number of different features, as either poisonous or edible. 
 
 ### In more detail
 
