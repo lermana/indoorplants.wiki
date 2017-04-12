@@ -2,8 +2,6 @@
 
 A module that provides streamlined and tidy model evaluation, for use with models from *sci-kit learn*.
 
-This is a first pass; the code works, but has not been optimized. Additionally, some changes could be made here for style and clarity.
-
 --
 
 #### key functions
@@ -24,4 +22,4 @@ Additional functions include decomposed routines used by the aforementioned vali
 
 #### dependencies
     
-This code was written using *Python 3.5*, *Pandas 0.19.2*, *sci-kit learn 0.18.1*, and *NumPy 1.12.0*, I can't think of anything here that requires Pandas .19, and ditto for NumPy 1.12. If using an older version of sci-kit learn however, the confusion_matrix function will have to be imported from *metrics* and not *model_selection*.	
+This code was written using *Python 3.5*, *Pandas 0.19.2*, *sci-kit learn 0.18.1*, and *NumPy 1.12.0*.	
