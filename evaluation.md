@@ -1,6 +1,6 @@
 #### overview
 
-A module that provides streamlined and tidy model evaluation, for use with models from *sci-kit learn*.
+A module that provides streamlined and tidy model evaluation, for use with models from *sci-kit learn*. [code](https://github.com/lermana/modeling/blob/master/evaluation.py)
 
 --
 
