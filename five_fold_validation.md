@@ -1,4 +1,4 @@
-Note: these docs. are in the process of being edited.
+**Note**: these docs. are in the process of being edited.
 
 *five_fold_validation*: allows for automated model evaluation. 
 
