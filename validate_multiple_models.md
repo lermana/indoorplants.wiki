@@ -1,3 +1,5 @@
+**Note**: these docs. are in the process of being edited.
+
 runs *five_fold_model_validation* for multiple models. 
 
 --
