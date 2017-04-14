@@ -24,7 +24,7 @@ Example function call:
 
 **Returns**: 
 
-* DataFrame of: train and test accuracies, precision, recall, and f1 score, for each trial, for each params set
+* Train and test accuracies, precision, recall, and f1 score, for each trial, for each params set
 * Provides 5-fold, shuffled (and stratified, if 'clf' passed) cross-validation
 
 Example results:
