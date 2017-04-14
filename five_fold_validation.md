@@ -1,37 +1,31 @@
-**Note**: these docs. are in the process of being edited.
-
-*five_fold_validation*: allows for automated model evaluation. 
+Allows for automated model evaluation. 
 
 --
 
-*Input*: 
+#### Input
 
-`model_func` 
-* uninstantiated sci-kit learn model object
+* *model_func*: uninstantiated scikit-learn model object
 
-`X`
-* Pandas DataFrame of features to be used for prediction
+* *X*: Pandas DataFrame containing features to be used for prediction
 
-`Y` 
-* Pandas Series or DataFrame of values to be predicted
+* *y*: Pandas Series or DataFrame containing responses
 
-`params_list (optional)`
-* list of dictionaries of fashion {param_name: value}
+* *problem*: specify 'reg' for regression or 'clf' for classification
 
---
+* *params_list* (optional): list of dictionaries of fashion {param_name: value}
 
-Example `model_func` and `params_list` args:
+* *scaler_obj* (optional): uninstantiated scikit-learn scaler object (isolated scaling within train & test data)
+
+Example function call:
 
 ![five_fold_input](images/single_args.png)
 
 --
 
-*Returns*: 
+**Returns**: 
 
-* DataFrame of: train and test accuracies, for each trial, for each params set
-* 5 trials in total, with data split into 5 shuffled, stratified folds
-
---
+* DataFrame of: train and test accuracies, precision, recall, and f1 score, for each trial, for each params set
+* Provides 5-fold, shuffled (and stratified, if 'clf' passed) cross-validation
 
 Example results:
 
