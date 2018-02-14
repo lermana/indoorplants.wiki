@@ -1,1 +1,1 @@
-Here you will find more detailed information on the included modules ([evaluation](https://github.com/lermana/modeling/wiki/evaluation)) and analysis projects ([mushroom classification](https://github.com/lermana/modeling/wiki/mushrooms)).
+The wiki became outdated as a result of updates to the repository and will not be made available until it has been updated. 
